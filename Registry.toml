@@ -4,6 +4,7 @@ repo = "https://github.com/GrigorySarnitsky/GBGRegistry.git"
 description = "The GBG Julia packages and the tool they share, at their released versions."
 
 [packages]
+0b9f5974-e29c-4e73-a6be-bb200b0662d8 = { name = "GBGCloudPhysics", path = "G/GBGCloudPhysics" }
 3aaacc91-4a61-401b-8a51-8cd29bd9b474 = { name = "GBGHomogeneousTurbulence", path = "G/GBGHomogeneousTurbulence" }
 3aee1de0-bb62-4679-b1c5-a861fbcaaa51 = { name = "GBGCodingTools", path = "G/GBGCodingTools" }
 f1da9c2b-0ac1-4736-96f9-af1c25aedab1 = { name = "GBGPeriodicFields", path = "G/GBGPeriodicFields" }
