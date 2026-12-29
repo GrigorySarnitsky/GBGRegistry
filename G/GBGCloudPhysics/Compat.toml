@@ -1,6 +1,12 @@
 [0]
-GBGPeriodicFields = "0.1"
-GBGStreamingStatistics = "0.1.2-0.1"
 Random = "1"
 Statistics = "1"
 julia = "1.12.0-1"
+
+["0-0.1"]
+GBGPeriodicFields = "0.1"
+GBGStreamingStatistics = "0.1.2-0.1"
+
+["0.2-0"]
+GBGPeriodicFields = "0.1.2-0.1"
+GBGStreamingStatistics = "0.3.1-0.3"
